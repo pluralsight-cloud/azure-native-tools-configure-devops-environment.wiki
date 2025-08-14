@@ -1,4 +1,4 @@
-# Azure DevOps Networking & Identity – Further Learning Resources
+# Secure Networking and Access – Further Learning Resources
 
 ## Secure Azure Networking
 - [Virtual network documentation](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview)  
