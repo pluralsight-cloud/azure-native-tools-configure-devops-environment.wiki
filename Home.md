@@ -1,6 +1,6 @@
-# Welcome to the Configure a DevOps Environment within Azure Native Tools wiki!
+# Configure a DevOps Environment within Azure Native Tools Learning Resources
 
-# Learning Resources
+
 
 ## Modules
 - [Secure Networking and Access](Secure-Networking-and-Access)
