@@ -29,13 +29,13 @@
 
 ## Provision and Secure a DevOps-Ready VM  
 - [Quickstart: Create a Linux virtual machine in the Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal)  
-- [Configure managed identities for Azure resources](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)  
+- [Managed identities for Azure VMs](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-managed-identities-work-vm)  
 - [Azure Monitor: Tutorial to monitor VM guest metrics](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/tutorial-monitor-vm-guest)  
-- [Azure Monitor Agent overview](https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-overview)  
+- [Azure Monitor Agent overview](https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-overview)
+- [Infrastructure automation for Azure VMs](https://learn.microsoft.com/en-us/azure/virtual-machines/infrastructure-automation)    
 
 ---
 
 ## Install DevOps Tools via VM Applications  
 - [Azure VM applications overview](https://learn.microsoft.com/en-us/azure/virtual-machines/vm-applications)  
-- [How to create and manage VM applications](https://learn.microsoft.com/en-us/azure/virtual-machines/vm-applications-how-to)  
-- [Infrastructure automation for Azure VMs](https://learn.microsoft.com/en-us/azure/virtual-machines/infrastructure-automation)  
+- [How to create and manage VM applications](https://learn.microsoft.com/en-us/azure/virtual-machines/vm-applications-how-to)   
