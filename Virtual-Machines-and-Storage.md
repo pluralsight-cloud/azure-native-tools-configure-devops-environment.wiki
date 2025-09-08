@@ -19,7 +19,7 @@
 ---
 
 ## Virtual Machines for DevOps  
-- [Azure Virtual Machines overview](https://learn.microsoft.com/en-us/azure/virtual-machines/vm-overview)  
+- [Azure Virtual Machines overview](https://learn.microsoft.com/en-us/azure/virtual-machines/overview)  
 - [Provision VMs for DevOps pipelines](https://learn.microsoft.com/en-us/azure/devops/pipelines/architectures/devops-pipelines-iaas-vms-architecture)  
 - [Use Azure Pipelines agents on Linux](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/linux-agent)  
 - [Use Azure Pipelines agents on Windows](https://learn.microsoft.com/en-us/azure/devops/pipelines/agents/windows-agent)  
