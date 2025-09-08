@@ -31,7 +31,7 @@
 - [Quickstart: Create a Linux virtual machine in the Azure portal](https://learn.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal)  
 - [Configure managed identities for Azure resources](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview)  
 - [Azure Monitor: Tutorial to monitor VM guest metrics](https://learn.microsoft.com/en-us/azure/azure-monitor/vm/tutorial-monitor-vm-guest)  
-- [Azure Virtual Machines diagnostics overview](https://learn.microsoft.com/en-us/azure/azure-monitor/essentials/diagnostics-logs-overview)  
+- [Azure Monitor Agent overview](https://learn.microsoft.com/en-us/azure/azure-monitor/agents/azure-monitor-agent-overview)  
 
 ---
 
